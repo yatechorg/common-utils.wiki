@@ -1,9 +1,9 @@
-* [Overview](#Overview)  
-* [Requirement Methods](#Requirement+Methods)  
-    * [`Args`](#Args)  
-    * [`StringArgs`](#StringArgs)  
-    * [`NumericArgs`](#NumericArgs)  
-    * [`CollectionArgs`](#CollectionArgs)  
+* [Overview](#overview)  
+* [Requirement Methods](#requirement-methods)  
+    * [`Args`](#args)  
+    * [`StringArgs`](#stringargs)  
+    * [`NumericArgs`](#numericargs)  
+    * [`CollectionArgs`](#collectionargs)  
 
 # Overview
 *requireX* is a set of utility methods, based on the form of the `Objects.requireNonNull` methods introduced in JDK 8. These utility methods continue and enhance with more capabilities to enforce requirements on method arguments. The *requireX* methods are organized by data types. All methods accept a first argument which is the value to check, and return the same value if the requirement is satisfied. A method accepts additional arguments if the requirement requires it. The last argument is the error message to use in the `IllegalArgumentException` which is thrown if the requirement is not satisfied. A `null` value does not satisfy the predefined methods.  
